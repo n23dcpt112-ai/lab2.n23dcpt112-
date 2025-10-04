@@ -1,5 +1,4 @@
 
----
 
 ````markdown
 # 🏨 LAB 02 – HOTEL BOOKING SYSTEM  
@@ -59,15 +58,15 @@ Sinh viên học cách mô tả **yêu cầu phần mềm** và **thiết kế h
 
 ### ⚙️ 1.3 Sequence UML  
 
-#### 🟢 a) Luồng Đặt phòng online
+#### 🟢 a) Luồng Đặt phòng online  
 1. Guest chọn phòng → hệ thống giữ phòng (hold).  
 2. Guest nhập thông tin và thanh toán.  
 3. Cổng thanh toán trả kết quả → hệ thống xác nhận & gửi email.  
 
-#### 🟣 b) Luồng Check-in / Check-out (Lễ tân)
+#### 🟣 b) Luồng Check-in / Check-out (Lễ tân)  
 1. Receptionist tra cứu mã đặt phòng.  
 2. Check-in: gán phòng thực tế, cập nhật trạng thái.  
-3. Check-out: tổng hợp chi phí, thu tiền, cập nhật buồng phòng.  
+3. Check-out: tổng hợp chi phí, thu tiền, cập nhật trạng thái phòng.  
 
 > Hai Sequence Diagram vẽ bằng PlantUML hoặc Draw.io, lưu cùng repo GitHub.
 
@@ -93,31 +92,37 @@ Staff(StaffID, Name, Role, Username, PasswordHash)
 * 1–N: Reservation → Payment
 * 1–N: Staff → Reservation
 
-ERD thể hiện rõ **PK, FK và các quan hệ 1–N**.
-Hình ERD được vẽ và upload trong repo.
+ERD thể hiện rõ **PK, FK** và các quan hệ 1–N. Hình ERD được vẽ và upload trong repo.
 
 ---
 
 ## 🧩 2. Triển khai chi tiết trên Jira (Agile – Scrum)
 
+**Link Jira dự án Lab 2:**
+
+> [https://student-team-tjrvokrv.atlassian.net/jira/software/projects/LAB2/boards/67/backlog](https://student-team-tjrvokrv.atlassian.net/jira/software/projects/LAB2/boards/67/backlog)
+
 ### 📦 Product Backlog (ví dụ)
 
 * Đăng ký / Đăng nhập khách hàng
 * Tìm phòng & xem chi tiết phòng
-* Đặt phòng & thanh toán online
+* Đặt phòng & giữ chỗ
+* Thanh toán online
 * Check-in / Check-out (Lễ tân)
 * Quản lý phòng & giá (Manager)
-* Báo cáo doanh thu
 * Công việc buồng phòng
+* Báo cáo doanh thu
 
-### 🗓️ Sprint Plan
+### 🗓️ Sprint Plan (mẫu)
 
-| Sprint       | Nội dung                                |
-| ------------ | --------------------------------------- |
-| **Sprint 1** | Auth, tìm phòng, xem chi tiết phòng     |
-| **Sprint 2** | Đặt phòng & giữ chỗ                     |
-| **Sprint 3** | Thanh toán & Check-in/out               |
-| **Sprint 4** | Báo cáo, housekeeping, tối ưu & release |
+| Sprint       | Nội dung chính                                    |
+| ------------ | ------------------------------------------------- |
+| **Sprint 1** | Auth, tìm phòng, xem chi tiết phòng               |
+| **Sprint 2** | Đặt phòng & giữ chỗ                               |
+| **Sprint 3** | Thanh toán & Check-in/out                         |
+| **Sprint 4** | Báo cáo doanh thu, housekeeping, tối ưu & release |
+
+Nếu trong Jira của bạn có **nhiều hơn 4 sprint** hoặc bạn đã phân nhỏ tasks trong mỗi sprint, mình có thể cập nhật bản README chính xác theo Jira của bạn — bạn gửi mình tên các sprint + nội dung từng sprint là ok.
 
 ### 🧭 Board Workflow
 
@@ -129,7 +134,7 @@ Hình ERD được vẽ và upload trong repo.
 
 **Ví dụ:**
 
-> As a guest, I want to book a room online so that I can stay conveniently.
+> As a guest, I want to book a room online so that I can travel dễ dàng.
 
 ---
 
@@ -142,15 +147,15 @@ Hình ERD được vẽ và upload trong repo.
   * Sequence Diagram
   * ERD
   * README.md mô tả dự án
-* **Đồng bộ Jira ↔ GitHub** bằng Smart Commit (nếu có).
+* **Đồng bộ Jira ↔ GitHub** bằng Smart Commit (nếu dùng).
 
   * Ví dụ commit:
 
-    ```
+    ```text
     #JIRA-123 Add: Booking use case diagram
     ```
-* Liên kết Jira của nhóm:
-  [https://student-team-tjrvokrv.atlassian.net/jira/software/projects/SC/boards/34/backlog](https://student-team-tjrvokrv.atlassian.net/jira/software/projects/SC/boards/34/backlog)
+* Liên kết tới Jira:
+  [https://student-team-tjrvokrv.atlassian.net/jira/software/projects/LAB2/boards/67/backlog](https://student-team-tjrvokrv.atlassian.net/jira/software/projects/LAB2/boards/67/backlog)
 
 ---
 
@@ -170,6 +175,4 @@ Hình ERD được vẽ và upload trong repo.
 
 ```
 
----
-
-
+---  
